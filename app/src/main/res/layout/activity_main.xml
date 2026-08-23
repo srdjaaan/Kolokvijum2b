@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <CheckBox
+        android:id="@+id/checkBoxSnimanje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Zaustavi snimanje" />
+
+    <CheckBox
+        android:id="@+id/checkBoxDrzave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Države" />
+
+    <Button
+        android:id="@+id/buttonSnimi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Snimi" />
+
+    <TextView
+        android:id="@+id/textViewLokacija"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Lokacija..."
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/textViewProximity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Proximity..."
+        android:textSize="16sp" />
+
+</LinearLayout>
